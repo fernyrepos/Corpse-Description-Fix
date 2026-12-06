@@ -7,7 +7,7 @@ namespace CorpseDescriptionFix
     {
         public CorpseDescriptionFixMod(ModContentPack pack) : base(pack)
         {
-            new Harmony("CorpseDescriptionFixMod").PatchAll();
+            new Harmony("CorpseDescriptionFixMod").PatchAll(System.Reflection.Assembly.GetExecutingAssembly());
         }
     }
 }
